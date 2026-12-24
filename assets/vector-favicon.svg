@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffb42e" stop-opacity=".5"/>
+      <stop offset=".35" stop-color="#da7300" stop-opacity=".28"/>
+      <stop offset=".68" stop-color="#da7300" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#0a0a0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".48" stop-color="#ffa014"/>
+      <stop offset="1" stop-color="#da7300" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#0a0a0b"/>
+  <circle cx="128" cy="128" r="122" fill="url(#aura)"/>
+  <g fill="none" stroke="#ffa014" stroke-opacity=".85" stroke-width="3">
+    <ellipse cx="128" cy="128" rx="92.16" ry="35.84" transform="rotate(25 128 128)"/>
+    <ellipse cx="128" cy="128" rx="107.52" ry="30.72" transform="rotate(-45 128 128)"/>
+    <ellipse cx="128" cy="128" rx="97.28" ry="40.96" transform="rotate(70 128 128)"/>
+    <ellipse cx="128" cy="128" rx="112.64" ry="25.6" transform="rotate(-15 128 128)"/>
+  </g>
+  <g fill="#ffd278" opacity=".95">
+    <g transform="rotate(25 128 128)">
+      <circle cx="210" cy="145" r="2.7"/>
+      <circle cx="78" cy="158" r="2.2"/>
+      <circle cx="100" cy="94" r="2.5"/>
+    </g>
+    <g transform="rotate(-45 128 128)">
+      <circle cx="224" cy="143" r="2.5"/>
+      <circle cx="54" cy="111" r="2.4"/>
+      <circle cx="133" cy="98" r="2.2"/>
+    </g>
+    <g transform="rotate(70 128 128)">
+      <circle cx="221" cy="149" r="2.5"/>
+      <circle cx="70" cy="153" r="2.3"/>
+      <circle cx="116" cy="88" r="2.6"/>
+    </g>
+    <g transform="rotate(-15 128 128)">
+      <circle cx="233" cy="136" r="2.5"/>
+      <circle cx="34" cy="118" r="2.3"/>
+      <circle cx="128" cy="103" r="2.5"/>
+    </g>
+  </g>
+  <circle cx="128" cy="128" r="15" fill="#ff9e14" opacity=".48" filter="url(#glow)"/>
+  <circle cx="128" cy="128" r="12" fill="url(#core)"/>
+</svg>

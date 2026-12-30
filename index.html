@@ -1522,13 +1522,6 @@
           return;
         }
 
-        const apiKey = apiKeyInput.value.trim();
-        if (!apiKey) {
-          addMessage("assistant", "Add your Gemini API key above to send messages. The key is kept only in this tab's session storage.");
-          apiKeyInput.focus();
-          return;
-        }
-
         const thisGeneration = ++requestGeneration;
         const controller = new AbortController();
         requestController = controller;

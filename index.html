@@ -1551,15 +1551,14 @@
           let result;
           for (let attempt = 0; ; attempt += 1) {
             const response = await fetch(
-              "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=" +
-              encodeURIComponent(apiKey),
-              {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(body),
-                signal: controller.signal
-              }
-            );
+  "https://vector-ai-backend-ombh.onrender.com/api/chat",
+  {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+    signal: controller.signal
+  }
+);
             const responseText = await response.text();
             try {
               result = responseText ? JSON.parse(responseText) : {};
